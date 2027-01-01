@@ -525,6 +525,7 @@ svg.diagram { width: 100%; height: auto; display: block; overflow: visible; }
   transition: border-color 150ms ease, background 150ms ease;
   letter-spacing: 0.02em;
 }
+a.card-action-btn { display: inline-block; text-decoration: none; }
 .card-action-btn:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 
 /* ---------- Video modal ---------- */

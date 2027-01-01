@@ -116,6 +116,27 @@ export const NODE_DATA = {
       ['kv', 'Status', 'Running', 'running'],
     ],
   },
+  'cardboard-trove': {
+    title: 'describe pod/cardboard-trove.app',
+    lines: [
+      ['prompt', '$ kubectl describe pod/cardboard-trove.app'],
+      ['blank'],
+      ['kv', 'Name', 'Cardboard Trove'],
+      ['kv', 'Type', 'Personal Product · shipped'],
+      ['kv', 'Platform', 'iOS · App Store · free'],
+      ['kv', 'Purpose', 'Board game collection'],
+      ['raw', '             + who borrowed what'],
+      ['kv', 'Features', 'BoardGameGeek import'],
+      ['raw', '             170k+ game catalogue'],
+      ['raw', '             Loans by friend · history'],
+      ['kv', 'Released', 'November 2026'],
+      ['kv', 'Status', 'Live', 'running'],
+    ],
+    link: {
+      href: 'https://apps.apple.com/us/app/cardboard-trove/id6835788413',
+      label: 'view on App Store',
+    },
+  },
   'telecom': {
     title: 'describe pod/telecom-coverage',
     lines: [

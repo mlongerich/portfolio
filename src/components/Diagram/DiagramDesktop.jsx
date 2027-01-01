@@ -251,12 +251,21 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
 
             {/* products namespace — row 2 */}
             <NodeGrp nodeId="pfa" ariaLabel="Projects For Asia — open details" {...nodeProps}>
-              <rect className="node-rect" x="440" y="855" width="560" height="100" rx="5" ry="5" />
+              <rect className="node-rect" x="440" y="855" width="480" height="100" rx="5" ry="5" />
               <text className="node-id" x="456" y="877">service/pfa</text>
               <text className="node-title" x="456" y="901">Projects For Asia</text>
               <text className="node-sub" x="456" y="921">IT Director (Volunteer) · 19 years</text>
               <text className="node-sub" x="456" y="938" fill="var(--text-dim)">▸ Ruby on Rails · active since 2007</text>
-              <NodeStatus nodeId="pfa" nodeStatuses={nodeStatuses} cx={980} cy={873} sx={966} sy={877} loading="connecting" ready="running" />
+              <NodeStatus nodeId="pfa" nodeStatuses={nodeStatuses} cx={900} cy={873} sx={886} sy={877} loading="connecting" ready="running" />
+            </NodeGrp>
+
+            <NodeGrp nodeId="cardboard-trove" ariaLabel="Cardboard Trove iOS app — open details" {...nodeProps}>
+              <rect className="node-rect" x="980" y="855" width="320" height="100" rx="5" ry="5" />
+              <text className="node-id" x="996" y="877">pod/cardboard-trove.app</text>
+              <text className="node-title" x="996" y="901">Cardboard Trove</text>
+              <text className="node-sub" x="996" y="921">iOS · board games + who borrowed them</text>
+              <text className="node-sub" x="996" y="938" fill="var(--text-dim)">▸ live on the App Store · Nov 2026</text>
+              <NodeStatus nodeId="cardboard-trove" nodeStatuses={nodeStatuses} cx={1280} cy={873} sx={1266} sy={877} loading="in review" ready="live" />
             </NodeGrp>
 
             {/* clients namespace */}
