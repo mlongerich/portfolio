@@ -22,7 +22,7 @@ export function ContactSection({ onTalkClick }) {
       </div>
 
       <footer className="site">
-        <span>© 2026 michael longerich · built as a system</span>
+        <span>© {new Date().getFullYear()} michael longerich · built as a system</span>
         <span>
           <span
             id="footerDot"

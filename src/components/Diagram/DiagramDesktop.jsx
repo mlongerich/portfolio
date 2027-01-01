@@ -152,6 +152,8 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <Arr id="plat-pfa"   d="M 440 575 L 500 855"   revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
             <Arr id="ai-trove"   d="M 990 575 L 940 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="infra-trove" d="M 870 575 L 900 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
+            <Arr id="infra-don"  d="M 876 575 L 1020 695" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
+            <Arr id="don-pfa"    d="M 980 780 L 660 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="infra-tel"  d="M 720 575 L 390 1050"  revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
             <Arr id="plat-school" d="M 460 575 L 990 1050" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
             <Arr id="ai-code"    d="M 1140 575 L 710 1250" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
@@ -171,6 +173,8 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <Pulse arrowId="plat-pfa"     dur="5.6s" begin="1.2s" revealedArrows={revealedArrows} />
             <Pulse arrowId="ai-trove"     dur="4.0s" begin="0.7s" revealedArrows={revealedArrows} />
             <Pulse arrowId="infra-trove"  dur="4.4s" begin="1.1s" revealedArrows={revealedArrows} />
+            <Pulse arrowId="infra-don"    dur="3.0s" begin="0.4s" revealedArrows={revealedArrows} />
+            <Pulse arrowId="don-pfa"      dur="3.4s" begin="1.3s" revealedArrows={revealedArrows} />
             <Pulse arrowId="infra-tel"    dur="4.8s" begin="0.4s" revealedArrows={revealedArrows} />
             <Pulse arrowId="plat-school"  dur="5.2s" begin="1.0s" revealedArrows={revealedArrows} />
             <Pulse arrowId="ai-code"      dur="4.5s" begin="0.6s" revealedArrows={revealedArrows} />
@@ -247,10 +251,10 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
               <rect className="node-rect" x="980" y="695" width="320" height="120" rx="5" ry="5" />
               <text className="node-id" x="996" y="717">pod/donation.app</text>
               <text className="node-title" x="996" y="741">Donation App</text>
-              <text className="node-sub" x="996" y="761">fundraising · mission project</text>
-              <text className="node-sub" x="996" y="778">full-stack web</text>
-              <text className="node-sub" x="996" y="798" fill="var(--text-dim)">▸ nonprofit · in development</text>
-              <NodeStatus nodeId="donation-app" nodeStatuses={nodeStatuses} cx={1280} cy={713} sx={1266} sy={717} loading="scheduled" ready="building" />
+              <text className="node-sub" x="996" y="761">internal tool · Projects For Asia</text>
+              <text className="node-sub" x="996" y="778">Rails · React · PostgreSQL · Docker</text>
+              <text className="node-sub" x="996" y="798" fill="var(--text-dim)">▸ in production · active development</text>
+              <NodeStatus nodeId="donation-app" nodeStatuses={nodeStatuses} cx={1280} cy={713} sx={1266} sy={717} loading="scheduled" ready="live · building" />
             </NodeGrp>
 
             {/* products namespace — row 2 */}
@@ -331,6 +335,8 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <ArrLabel id="plat-pfa"     activeArrow={activeArrow} x={505}  y={759} text="supports" />
             <ArrLabel id="ai-trove"     activeArrow={activeArrow} x={953}  y={839} text="built with" anchor="start" />
             <ArrLabel id="infra-trove"  activeArrow={activeArrow} x={888}  y={839} text="ships to production" anchor="end" />
+            <ArrLabel id="infra-don"    activeArrow={activeArrow} x={953}  y={639} text="ships to production" />
+            <ArrLabel id="don-pfa"      activeArrow={activeArrow} x={729}  y={839} text="serves" />
             <ArrLabel id="infra-tel"    activeArrow={activeArrow} x={654}  y={670} text="built on" />
             <ArrLabel id="plat-school"  activeArrow={activeArrow} x={566}  y={670} text="delivered" />
             <ArrLabel id="ai-code"      activeArrow={activeArrow} x={1097}  y={643} text="algorithm" />

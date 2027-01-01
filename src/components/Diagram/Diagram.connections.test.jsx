@@ -13,6 +13,14 @@ const props = {
   handlers: {},
 };
 
+test.each([['desktop', DiagramDesktop], ['mobile', DiagramMobile]])('%s connects Donation App to Infrastructure and Projects For Asia', (_, Diagram) => {
+  expect(ARROW_ENDPOINTS['infra-don']).toEqual(['node-infra-eng', 'node-donation-app']);
+  expect(ARROW_ENDPOINTS['don-pfa']).toEqual(['node-donation-app', 'node-pfa']);
+  const { container } = render(<Diagram {...props} />);
+  expect(container.querySelector('.arr[data-arrow="infra-don"]')).toBeInTheDocument();
+  expect(container.querySelector('.arr[data-arrow="don-pfa"]')).toBeInTheDocument();
+});
+
 describe('Cardboard Trove connections', () => {
   test('has lines in from AI & Automation and Infrastructure', () => {
     expect(ARROW_ENDPOINTS['ai-trove']).toEqual(['node-ai-tooling', 'node-cardboard-trove']);

@@ -45,14 +45,14 @@ export function HeroSection() {
               {heroReady ? 'running' : heroWord}
             </span>
           </span>
-          <span><span className="k">uptime:</span> <span className="v">12y · still running</span></span>
+          <span><span className="k">uptime:</span> <span className="v">13y · still running</span></span>
         </div>
       </div>
       <div className="hero-about" id="about">
         <h2><span className="key">$</span> whoami</h2>
         <p>
           I lead cross-functional engineering teams and direct platform strategy.{' '}
-          <span className="accent">Lead Consultant at Thoughtworks</span>, currently embedded with an airline client where I technical lead a team of 20, improving ticketing flexibility and operational efficiency.
+          <span className="accent">Lead Consultant at Thoughtworks</span>, currently embedded with an airline client where I am the technical lead for a team of 20, improving ticketing flexibility and operational efficiency.
         </p>
         <p>
           I build backend systems, cloud platforms, and the kind of infrastructure work nobody notices until it breaks. The stuff that lets other engineers ship faster.
@@ -64,7 +64,8 @@ export function HeroSection() {
           I enjoy solving messy operational problems, improving developer experience, and building systems other engineers actually enjoy working with.
         </p>
         <p className="muted">
-          Outside of client work: community lead for Thoughtworks' Platform Engineering and AI groups, conference speaker, active mentor, and the kind of person who builds a meeting-notes app on the side just because.
+          Outside of client work: community lead for Thoughtworks' Platform Engineering and AI groups, conference speaker and active mentor. I also build and ship my own products. The latest is{' '}
+          <a className="accent" href="https://apps.apple.com/us/app/cardboard-trove/id6835788413" target="_blank" rel="noopener noreferrer">Cardboard Trove</a>, an iOS app for board game collectors.
         </p>
       </div>
       <HeroFoot />
