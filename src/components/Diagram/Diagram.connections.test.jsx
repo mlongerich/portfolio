@@ -14,15 +14,15 @@ const props = {
 };
 
 describe('Cardboard Trove connections', () => {
-  test('has a line in from AI & Automation and out to AI Meeting Notes', () => {
+  test('has lines in from AI & Automation and Infrastructure', () => {
     expect(ARROW_ENDPOINTS['ai-trove']).toEqual(['node-ai-tooling', 'node-cardboard-trove']);
-    expect(ARROW_ENDPOINTS['trove-dash']).toEqual(['node-cardboard-trove', 'node-dashnote']);
+    expect(ARROW_ENDPOINTS['infra-trove']).toEqual(['node-infra-eng', 'node-cardboard-trove']);
   });
 
   test.each([['desktop', DiagramDesktop], ['mobile', DiagramMobile]])('%s draws both lines', (_, Diagram) => {
     const { container } = render(<Diagram {...props} />);
     expect(container.querySelector('.arr[data-arrow="ai-trove"]')).toBeInTheDocument();
-    expect(container.querySelector('.arr[data-arrow="trove-dash"]')).toBeInTheDocument();
+    expect(container.querySelector('.arr[data-arrow="infra-trove"]')).toBeInTheDocument();
   });
 });
 

@@ -37,7 +37,7 @@ export const ARROW_ENDPOINTS = {
   'ai-dash': ['node-ai-tooling', 'node-dashnote'],
   'plat-pfa': ['node-platform-eng', 'node-pfa'],
   'ai-trove': ['node-ai-tooling', 'node-cardboard-trove'],
-  'trove-dash': ['node-cardboard-trove', 'node-dashnote'],
+  'infra-trove': ['node-infra-eng', 'node-cardboard-trove'],
   'infra-tel': ['node-infra-eng', 'node-telecom'],
   'plat-school': ['node-platform-eng', 'node-prem-school'],
   'ai-code': ['node-ai-tooling', 'node-codingame'],

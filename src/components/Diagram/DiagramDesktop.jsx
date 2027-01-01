@@ -148,10 +148,10 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <Arr id="tech-ai"     d="M 820 340 L 1140 455" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="plat-air"   d="M 300 575 L 300 695" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="infra-air"  d="M 620 575 L 400 695" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
-            <Arr id="ai-dash"    d="M 1080 575 L 880 695" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
+            <Arr id="ai-dash"    d="M 1080 575 L 840 695" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="plat-pfa"   d="M 440 575 L 500 855"   revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
-            <Arr id="ai-trove"   d="M 1000 575 L 930 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
-            <Arr id="trove-dash" d="M 815 855 L 815 815" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
+            <Arr id="ai-trove"   d="M 990 575 L 940 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
+            <Arr id="infra-trove" d="M 870 575 L 900 855" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} />
             <Arr id="infra-tel"  d="M 720 575 L 390 1050"  revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
             <Arr id="plat-school" d="M 460 575 L 990 1050" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
             <Arr id="ai-code"    d="M 1140 575 L 710 1250" revealedArrows={revealedArrows} activeArrow={activeArrow} setActiveArrow={setActiveArrow} dashed />
@@ -170,7 +170,7 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <Pulse arrowId="ai-dash"      dur="3.0s" begin="0.9s" revealedArrows={revealedArrows} />
             <Pulse arrowId="plat-pfa"     dur="5.6s" begin="1.2s" revealedArrows={revealedArrows} />
             <Pulse arrowId="ai-trove"     dur="4.0s" begin="0.7s" revealedArrows={revealedArrows} />
-            <Pulse arrowId="trove-dash"   dur="2.0s" begin="1.1s" revealedArrows={revealedArrows} />
+            <Pulse arrowId="infra-trove"  dur="4.4s" begin="1.1s" revealedArrows={revealedArrows} />
             <Pulse arrowId="infra-tel"    dur="4.8s" begin="0.4s" revealedArrows={revealedArrows} />
             <Pulse arrowId="plat-school"  dur="5.2s" begin="1.0s" revealedArrows={revealedArrows} />
             <Pulse arrowId="ai-code"      dur="4.5s" begin="0.6s" revealedArrows={revealedArrows} />
@@ -329,8 +329,8 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <ArrLabel id="infra-air"    activeArrow={activeArrow} x={510}  y={639} text="underlies" />
             <ArrLabel id="ai-dash"      activeArrow={activeArrow} x={980}  y={639} text="powers" />
             <ArrLabel id="plat-pfa"     activeArrow={activeArrow} x={505}  y={759} text="supports" />
-            <ArrLabel id="ai-trove"     activeArrow={activeArrow} x={935}  y={759} text="built with" />
-            <ArrLabel id="trove-dash"   activeArrow={activeArrow} x={825}  y={839} text="shares stack" anchor="start" />
+            <ArrLabel id="ai-trove"     activeArrow={activeArrow} x={953}  y={839} text="built with" anchor="start" />
+            <ArrLabel id="infra-trove"  activeArrow={activeArrow} x={888}  y={839} text="ships to production" anchor="end" />
             <ArrLabel id="infra-tel"    activeArrow={activeArrow} x={654}  y={670} text="built on" />
             <ArrLabel id="plat-school"  activeArrow={activeArrow} x={566}  y={670} text="delivered" />
             <ArrLabel id="ai-code"      activeArrow={activeArrow} x={1097}  y={643} text="algorithm" />

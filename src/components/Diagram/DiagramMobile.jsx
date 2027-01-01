@@ -123,7 +123,7 @@ export function DiagramMobile({ revealed, revealedArrows, nodeStatuses, activeNo
           <MArr id="ai-dash"      d="M 350 484 C 396 530, 396 620, 350 656" revealedArrows={revealedArrows} />
           <MArr id="plat-pfa"     d="M 30 312 C -16 460, -16 700, 30 828" revealedArrows={revealedArrows} dashed />
           <MArr id="ai-trove"     d="M 360 484 C 408 600, 408 800, 360 914" revealedArrows={revealedArrows} />
-          <MArr id="trove-dash"   d="M 50 914 C 4 870, 4 772, 50 728" revealedArrows={revealedArrows} />
+          <MArr id="infra-trove"  d="M 40 398 C -10 560, -10 760, 40 914" revealedArrows={revealedArrows} />
           <MArr id="ai-comm"      d="M 370 484 C 420 750, 420 1326, 370 1464" revealedArrows={revealedArrows} />
           <MArr id="plat-speak"   d="M 22 312 C -42 600, -42 1146, 22 1286" revealedArrows={revealedArrows} />
           <MArr id="speak-comm"   d="M 370 1364 C 404 1406, 404 1422, 370 1464" revealedArrows={revealedArrows} />
@@ -139,7 +139,7 @@ export function DiagramMobile({ revealed, revealedArrows, nodeStatuses, activeNo
           <MPulse arrowId="ai-dash"      dur="3.0s" begin="0.9s" revealedArrows={revealedArrows} />
           <MPulse arrowId="plat-pfa"     dur="5.6s" begin="1.2s" revealedArrows={revealedArrows} />
           <MPulse arrowId="ai-trove"     dur="4.0s" begin="0.7s" revealedArrows={revealedArrows} />
-          <MPulse arrowId="trove-dash"   dur="2.6s" begin="1.1s" revealedArrows={revealedArrows} />
+          <MPulse arrowId="infra-trove"  dur="4.4s" begin="1.1s" revealedArrows={revealedArrows} />
           <MPulse arrowId="ai-comm"      dur="5.0s" begin="0s"   revealedArrows={revealedArrows} />
           <MPulse arrowId="plat-speak"   dur="4.2s" begin="1.4s" revealedArrows={revealedArrows} />
           <MPulse arrowId="speak-comm"   dur="2.4s" begin="0.7s" revealedArrows={revealedArrows} />
@@ -279,7 +279,7 @@ export function DiagramMobile({ revealed, revealedArrows, nodeStatuses, activeNo
           <g className="arrow-label-group" data-arrow="ai-dash"><text className="arrow-label" x="394" y="595" fontSize="9" textAnchor="end">powers</text></g>
           <g className="arrow-label-group" data-arrow="plat-pfa"><text className="arrow-label" x="-18" y="550" fontSize="9" textAnchor="start">supports</text></g>
           <g className="arrow-label-group" data-arrow="ai-trove"><text className="arrow-label" x="404" y="700" fontSize="9" textAnchor="end">built with</text></g>
-          <g className="arrow-label-group" data-arrow="trove-dash"><text className="arrow-label" x="6" y="821" fontSize="9" textAnchor="start">shares stack</text></g>
+          <g className="arrow-label-group" data-arrow="infra-trove"><text className="arrow-label" x="4" y="650" fontSize="9" textAnchor="start">ships to production</text></g>
           <g className="arrow-label-group" data-arrow="ai-comm"><text className="arrow-label" x="424" y="986" fontSize="9" textAnchor="end">drives</text></g>
           <g className="arrow-label-group" data-arrow="plat-speak"><text className="arrow-label" x="-42" y="800" fontSize="9" textAnchor="start">informs</text></g>
           <g className="arrow-label-group" data-arrow="speak-comm"><text className="arrow-label" x="404" y="1416" fontSize="9" textAnchor="end">amplifies</text></g>
