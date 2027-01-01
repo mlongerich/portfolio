@@ -38,3 +38,20 @@ test('desktop products row 2 has equal boxes aligned to row 1 edges', () => {
   expect(box('pfa').left).toBe(box('airline').left);
   expect(box('cardboard-trove').right).toBe(box('donation-app').right);
 });
+
+test('desktop arrow labels never sit on a box', () => {
+  const { container } = render(<DiagramDesktop {...props} />);
+  const num = (el, name) => Number(el.getAttribute(name));
+  const boxes = [...container.querySelectorAll('.node-rect')];
+  const covered = [...container.querySelectorAll('.arrow-label')].filter((label) => {
+    // Approximate text bounds: 7px per character, 10px above the baseline, 3px below.
+    const width = label.textContent.length * 7;
+    const shift = { start: 0, middle: width / 2, end: width }[label.getAttribute('text-anchor')];
+    const left = num(label, 'x') - shift;
+    const y = num(label, 'y');
+    return boxes.some((b) =>
+      left < num(b, 'x') + num(b, 'width') && left + width > num(b, 'x') &&
+      y - 10 < num(b, 'y') + num(b, 'height') && y + 3 > num(b, 'y'));
+  });
+  expect(covered.map((label) => label.textContent)).toEqual([]);
+});

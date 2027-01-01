@@ -334,8 +334,8 @@ export function DiagramDesktop({ revealed, revealedArrows, nodeStatuses, activeN
             <ArrLabel id="infra-tel"    activeArrow={activeArrow} x={654}  y={670} text="built on" />
             <ArrLabel id="plat-school"  activeArrow={activeArrow} x={566}  y={670} text="delivered" />
             <ArrLabel id="ai-code"      activeArrow={activeArrow} x={1097}  y={643} text="algorithm" />
-            <ArrLabel id="ai-comm"      activeArrow={activeArrow} x={1115} y={900} text="drives" />
-            <ArrLabel id="plat-speak"   activeArrow={activeArrow} x={375}  y={878} text="informs" anchor="start" />
+            <ArrLabel id="ai-comm"      activeArrow={activeArrow} x={1120} y={839} text="drives" />
+            <ArrLabel id="plat-speak"   activeArrow={activeArrow} x={403}  y={839} text="informs" />
             <ArrLabel id="speak-comm"   activeArrow={activeArrow} x={710}  y={1245} text="amplifies" />
           </g>
 
