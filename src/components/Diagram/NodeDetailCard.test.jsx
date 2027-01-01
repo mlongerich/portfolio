@@ -96,6 +96,20 @@ describe('NodeDetailCard', () => {
     expect(onOutsideClick).toHaveBeenCalled();
   });
 
+  test('renders Cardboard Trove details with an App Store link', () => {
+    render(<Harness activeNodeId="cardboard-trove" pinnedNodeId={null} />);
+    expect(document.getElementById('termBody').innerHTML).toContain('Cardboard Trove');
+    const link = screen.getByRole('link', { name: /view on app store/i });
+    expect(link).toHaveAttribute('href', 'https://apps.apple.com/us/app/cardboard-trove/id6835788413');
+    expect(link).toHaveAttribute('target', '_blank');
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  });
+
+  test('no store link for nodes without one', () => {
+    render(<Harness activeNodeId="tech-lead" pinnedNodeId={null} />);
+    expect(screen.queryByRole('link')).not.toBeInTheDocument();
+  });
+
   test('dialog has aria-labelledby pointing to termTitle', () => {
     render(<Harness activeNodeId="tech-lead" pinnedNodeId={null} />);
     const dialog = document.querySelector('[role="dialog"]');

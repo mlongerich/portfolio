@@ -41,6 +41,7 @@ export function NodeDetailCard({ activeNodeId, pinnedNodeId, activeNodeEl, nodeS
   const visible = !!activeNodeId;
   const data = visible ? NODE_DATA[activeNodeId] : null;
   const hasTalk = visible && TALK_NODES.has(activeNodeId) && !!onTalkClick;
+  const link = data?.link ?? null;
   const [closeHovered, setCloseHovered] = useHoverState();
 
   const liveState = visible ? (nodeStatuses?.[activeNodeId] ?? 'loading') : null;
@@ -143,6 +144,13 @@ export function NodeDetailCard({ activeNodeId, pinnedNodeId, activeNodeEl, nodeS
           <button className="card-action-btn" onClick={onTalkClick}>
             ▶ watch talk
           </button>
+        </div>
+      )}
+      {link && (
+        <div className="card-action">
+          <a className="card-action-btn" href={link.href} target="_blank" rel="noopener noreferrer">
+            ↗ {link.label}
+          </a>
         </div>
       )}
     </div>

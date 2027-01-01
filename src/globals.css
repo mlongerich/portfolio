@@ -100,6 +100,10 @@ nav.anchors a:hover, nav.anchors a.hovered { color: var(--text); }
 }
 .theme-toggle:hover, .theme-toggle.hovered { color: var(--text); border-color: var(--accent); }
 .theme-toggle svg { width: 12px; height: 12px; }
+@media (max-width: 540px) {
+  .brand .slash, .brand .role, .theme-toggle span { display: none; }
+  nav.anchors { gap: 16px; }
+}
 html[data-theme="dark"] .theme-toggle .sun { display: none; }
 html[data-theme="light"] .theme-toggle .moon { display: none; }
 
@@ -525,6 +529,7 @@ svg.diagram { width: 100%; height: auto; display: block; overflow: visible; }
   transition: border-color 150ms ease, background 150ms ease;
   letter-spacing: 0.02em;
 }
+a.card-action-btn { display: inline-block; text-decoration: none; }
 .card-action-btn:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 
 /* ---------- Video modal ---------- */

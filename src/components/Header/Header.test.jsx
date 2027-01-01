@@ -46,7 +46,7 @@ describe('Header', () => {
 
   test('nav links lose hovered class on mouseleave', () => {
     render(<Header />);
-    const link = screen.getByText('/about');
+    const link = screen.getByText('/contact');
     fireEvent.mouseEnter(link);
     fireEvent.mouseLeave(link);
     expect(link).not.toHaveClass('hovered');
